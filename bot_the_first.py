@@ -17,7 +17,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     keybord = [
         ['направо','налево']
     ]
-    reply_markup = ReplyKeyboardMarkup(keyboard, resize_keyboard=True)
+    reply_markup = ReplyKeyboardMarkup(keybord, resize_keyboard=True)
     
     await update.message.reply_text(
         f"Привет, {first_name}! Твой username: @{username}\n\n"
@@ -83,3 +83,4 @@ def main():
 if __name__ == '__main__':
 
     main()
+
